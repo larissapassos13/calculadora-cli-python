@@ -1,6 +1,6 @@
-<h1>Projeto desenvolvido durante curso de Python.</h1>
+<h2>Projeto desenvolvido durante curso de Python.</h2>
 
-# Funcionalidades
+📌 Funcionalidades
 
 Operações básicas (+, -, *, /)
 
@@ -10,10 +10,10 @@ Verificação de operador inválido
 
 Loop contínuo até o usuário sair
 
-# Tecnologias
+🛠 Tecnologias
 
 Python 3
 
-# Objetivo
+🎯 Objetivo
 
 Praticar lógica de programação, estruturas condicionais, laços de repetição e tratamento de exceções.
